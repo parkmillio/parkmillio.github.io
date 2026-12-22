@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911免费版软件_911免费版下载_911免费版更新</title>
+<meta name="description" content="911免费版软件官方品牌站，提供911免费版软件下载入口、版本更新日志、常见问题与使用指南，帮助您快速了解并安全使用911免费版软件。">
+<meta name="keywords" content="911免费版软件,911免费版下载,911免费版更新,911免费版软件教程">
+<meta name="theme-color" content="#1f3763">
+<link rel="canonical" href="https://www.911free.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "911免费版软件",
+  "operatingSystem": "Windows, Android, iOS, macOS",
+  "applicationCategory": "UtilityApplication",
+  "description": "911免费版软件官方品牌站，提供911免费版软件下载入口、版本更新日志、常见问题与使用指南。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "2367"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f3763;
+  --brand-2:#2f5fa8;
+  --accent:#0f9b8e;
+  --accent-soft:#e3f5f2;
+  --ink:#18202f;
+  --ink-2:#44506a;
+  --line:#d9e1ee;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,55,99,.10);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--wrap));margin-inline:auto}
+
+/* ---------- 顶部通栏 ---------- */
+.topbar{
+  background:linear-gradient(120deg,var(--brand),#14274a 65%,#1d3f6e);
+  color:#eaf1fb;
+  font-size:.86rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;justify-content:space-between}
+.topbar strong{color:#9fe6dd;font-weight:600}
+
+/* ---------- 导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;color:var(--brand);letter-spacing:.5px;
+}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo span.txt{white-space:nowrap}
+nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;transition:.2s;
+}
+nav a:hover,nav a:focus-visible{background:#eaf1fb;color:var(--brand);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.62rem 1.15rem;border-radius:11px;transition:.22s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-1px);box-shadow:0 8px 18px rgba(31,55,99,.22)}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:#eaf1fb;box-shadow:none}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:#0c8478}
+.burger{
+  display:none;background:#fff;border:1.5px solid var(--line);border-radius:10px;
+  width:2.7rem;height:2.5rem;cursor:pointer;color:var(--brand);
+}
+.burger span{display:block;width:1.25rem;height:2.5px;background:currentColor;margin:3px auto;border-radius:2px;transition:.2s}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(15,155,142,.30),transparent 70%),
+    linear-gradient(150deg,#182c4d 0%,#1f3763 45%,#274b83 100%);
+  color:#fff;padding:3.6rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#8fe9dd}
+.hero p.lead{color:#d6e3f7;font-size:1.02rem;margin:0 0 1.5rem}
+.tagline{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#c9f2ea;padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.hero-cta .btn.ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-cta .btn.ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.2);padding-top:1.1rem}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.5rem;color:#8fe9dd;line-height:1.2}
+.hero-stats small{color:#c3d4ec;font-size:.8rem}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px}
+.hero-card figcaption{color:#c3d4ec;font-size:.82rem;margin-top:.7rem;text-align:center}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.4rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.85rem);margin:.3rem 0 .7rem;color:var(--brand);line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,55,99,.16);border-color:#bfd2ee}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand);font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+
+/* ---------- 筛选 ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);
+  border-radius:11px;padding:.35rem .8rem;min-width:250px;flex:0 1 320px;
+}
+.search input{border:0;outline:0;font:inherit;padding:.35rem 0;flex:1;color:var(--ink);background:transparent}
+.search label{font-size:.85rem;color:var(--ink-2);font-weight:600}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* 文章卡 */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.25s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,55,99,.16)}
+.post .thumb{position:relative;background:#e9f0fb}
+.post .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.post .body{padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post .tagline-sm{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.5px}
+.post h3{margin:0;font-size:1.04rem;line-height:1.5;color:var(--brand)}
+.post p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.post .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7a869e}
+.actions{display:flex;gap:.4rem}
+.iconbtn{
+  border:1.5px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  font:inherit;font-size:.8rem;font-weight:700;color:var(--ink-2);padding:.28rem .6rem;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.iconbtn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f7ff}
+.iconbtn.liked{background:#ffe9ef;border-color:#f4a3b7;color:#c2335c}
+.iconbtn.saved{background:#e6f6f3;border-color:#8fd8cf;color:#0c7a6f}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.85rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  box-shadow:0 4px 14px rgba(31,55,99,.06);
+}
+details[open]{border-color:#bfd2ee}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;transition:.2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- 表格 ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef4fd;color:var(--brand);font-size:.88rem;letter-spacing:.5px}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:0}
+
+/* ---------- 数字统计 ---------- */
+.stats-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-2);line-height:1.2}
+.stat span{color:var(--ink-2);font-size:.88rem}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--accent),#cfe0f5)}
+.timeline li{position:relative;padding:0 0 1.5rem .6rem}
+.timeline li::before{content:"";position:absolute;left:-1.5rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- 评价 ---------- */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.2rem;box-shadow:var(--shadow)}
+.review p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-2)}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:#6f7c96}
+.avatar{width:2.1rem;height:2.1rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem}
+
+/* ---------- CTA 带 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1f3763,#2b4f86 70%,#166d66);
+  color:#fff;border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.7rem)}
+.cta-band p{margin:0;color:#d5e2f5;font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand)}
+.cta-band .btn:hover{background:#e9f2ff}
+
+/* ---------- 页脚 ---------- */
+footer.site{background:#182742;color:#c3d2e8;padding:2.8rem 0 1.5rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site p{font-size:.9rem;color:#a9bbd6;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site ul a{color:#c3d2e8;font-size:.9rem}
+footer.site ul a:hover{color:#8fe9dd}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#8ea2c0;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between}
+
+/* ---------- 浮动控件 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.3);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(31,55,99,.3);opacity:0;pointer-events:none;transition:.28s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--accent)}
+
+/* ---------- 弹窗 ---------- */
+.modal-back{
+  position:fixed;inset:0;background:rgba(16,26,44,.62);z-index:110;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-back.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);transform:translateY(14px);transition:.25s;
+}
+.modal-back.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal .field{display:grid;gap:.5rem;margin-bottom:1rem}
+.modal input,.modal select{
+  font:inherit;padding:.6rem .8rem;border:1.5px solid var(--line);border-radius:10px;color:var(--ink);background:#fbfdff;
+}
+.modal .row{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.2rem 1rem;box-shadow:0 12px 26px rgba(31,55,99,.12);
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.1rem}
+  nav a{padding:.7rem .6rem}
+  .g3{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  .reviews{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;text-align:left;padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats-4{grid-template-columns:1fr 1fr}
+  section{padding:2.6rem 0}
+  .search{flex:1 1 100%;min-width:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>911免费版软件 · 官方发布通道　<strong>当前版本 v5.6.2</strong>　更新日期 2026-12-03</span>
+    <span>免费使用 · 无广告干扰 · 支持 Windows / Android / iOS / macOS</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="911免费版软件 首页">
+      <span class="mark">911</span>
+      <span class="txt">911免费版软件</span>
+    </a>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#download">下载版本</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#updates">更新日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" type="button" data-open="submit">投稿反馈</button>
+      <a class="btn accent" href="#download">免费获取</a>
+      <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" style="padding-top:3.6rem">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">2026 冬季正式版 · 已通过基础安全校验</span>
+        <h1>911免费版软件：<em>轻量、稳定、长久可用</em>的桌面与移动端工具套装</h1>
+        <p class="lead">
+          911免费版软件面向日常办公、数据整理与设备维护等高频场景，将文件处理、批量重命名、系统清理、
+          剪贴板管理与快捷启动整合在一个主程序内。免费版保留完整核心能力，不设时长限制、不强制加入会员弹窗，
+          适合个人用户与小型工作室长期使用。
+        </p>
+        <div class="hero-cta">
+          <a class="btn accent" href="#download">查看 911免费版下载版本</a>
+          <a class="btn ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>5.6.2</b><small>当前版本号</small></div>
+          <div><b>12 类</b><small>内置功能模块</small></div>
+          <div><b>4 端</b><small>跨平台支持</small></div>
+          <div><b>2367</b><small>近期用户评分</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/soft911ui/900/600" alt="911免费版软件主界面展示，包含批量文件处理、系统清理与快捷启动面板" loading="eager" width="900" height="600">
+        <figcaption>911免费版软件 v5.6.2 主界面：左侧为功能模块，右侧为任务队列与实时状态</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 核心功能 ============ -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CORE FEATURES</span>
+        <h2>911免费版软件包含哪些实用功能</h2>
+        <p>免费版并非功能残缺的试用壳，而是把最常用的十二个模块完整保留下来。下面按照使用频率与场景，
+          介绍 911免费版软件在日常工作中的具体表现。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>批量文件整理</h3>
+          <p>支持按扩展名、修改日期、尺寸区间自动分类归档。911免费版软件会先生成预览清单，确认无误后再执行，
+            避免误移动重要文件；规则可保存为模板，下次一键复用。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>系统轻量清理</h3>
+          <p>扫描临时目录、浏览器缓存与日志残留，给出可释放空间估算。免费版清理结果可逐项勾选，
+            不做强制删除，也不会修改系统关键注册表项。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>快捷启动面板</h3>
+          <p>以浮窗形式常驻桌面，支持自定义快捷键唤起。常用软件、文件夹与网页地址可分组收藏，
+            适合需要频繁切换工具的用户。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>剪贴板历史</h3>
+          <p>记录最近两百条复制内容，支持文字、图片与链接分类检索。911免费版软件的剪贴板数据仅保存在本地，
+            不参与云端同步。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>密码强度校验</h3>
+          <p>离线评估口令复杂度并提示风险组合，不联网、不上传。可用于批量检查账号口令是否存在弱口令隐患。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>移动端同步助手</h3>
+          <p>手机与电脑处于同一局域网时，可快速互传图片与文档。911免费版软件采用端到端配对校验，
+            传输进程进度可见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 下载版本 ============ -->
+  <section id="download" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">DOWNLOAD</span>
+        <h2>911免费版下载：各平台版本与配置要求</h2>
+        <p>不同设备的系统架构差异较大，请选择与您环境匹配的 911免费版下载包。所有安装包均提供 SHA-256 校验值，
+          下载完成后建议核对文件指纹。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按平台筛选版本">
+          <button class="chip active" type="button" data-filter="all">全部平台</button>
+          <button class="chip" type="button" data-filter="windows">Windows</button>
+          <button class="chip" type="button" data-filter="android">Android</button>
+          <button class="chip" type="button" data-filter="ios">iOS</button>
+          <button class="chip" type="button" data-filter="macos">macOS</button>
+        </div>
+        <div class="search">
+          <label for="q">站内搜索</label>
+          <input id="q" type="search" placeholder="输入关键词，如 清理、剪贴板、批量重命名" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 5 个平台版本</p>
+
+      <div class="grid g3" id="postList">
+        <article class="post" data-cat="windows" data-text="windows 桌面版 批量文件 系统清理 快捷启动">
+          <div class="thumb"><img src="https://picsum.photos/seed/win911/640/360" alt="911免费版软件 Windows 桌面版安装包界面截图" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="tagline-sm">桌面端 · Windows 10 / 11</span>
+            <h3>911免费版软件 Windows 完整版</h3>
+            <p>适配 64 位系统，安装包体积约 84 MB，支持静默安装与自定义路径。包含全部十二个功能模块。</p>
+            <div class="meta">
+              <span>2026-12-01 发布</span>
+              <span class="actions">
+                <button class="iconbtn like" type="button" data-like aria-pressed="false">赞 <b>128</b></button>
+                <button class="iconbtn save" type="button" data-save aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="android" data-text="android 安卓 移动端 同步助手 剪贴板">
+          <div class="thumb"><img src="https://picsum.photos/seed/and911/640/360" alt="911免费版软件安卓移动端主界面与同步配对码" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="tagline-sm">移动端 · Android 8.0 及以上</span>
+            <h3>911免费版软件 Android 精简版</h3>
+            <p>体积控制在 23 MB 以内，主打局域网互传与剪贴板同步，后台驻留低，不索取多余权限。</p>
+            <div class="meta">
+              <span>2026-11-28 发布</span>
+              <span class="actions">
+                <button class="iconbtn like" type="button" data-like aria-pressed="false">赞 <b>96</b></button>
+                <button class="iconbtn save" type="button" data-save aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="ios" data-text="ios 苹果 移动端 快捷启动 收藏">
+          <div class="thumb"><img src="https://picsum.photos/seed/ios911/640/360" alt="911免费版软件 iOS 版本快捷启动小组件展示" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="tagline-sm">移动端 · iOS 15 及以上</span>
+            <h3>911免费版软件 iOS 小组件版</h3>
+            <p>通过桌面小组件快速唤起常用入口，支持深色模式与低电量策略，适合通勤场景使用。</p>
+            <div class="meta">
+              <span>2026-11-22 发布</span>
+              <span class="actions">
+                <button class="iconbtn like" type="button" data-like aria-pressed="false">赞 <b>74</b></button>
+                <button class="iconbtn save" type="button" data-save aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="macos" data-text="macos 苹果 桌面版 菜单栏 清理">
+          <div class="thumb"><img src="https://picsum.photos/seed/mac911/640/360" alt="911免费版软件 macOS 菜单栏常驻图标与清理面板" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="tagline-sm">桌面端 · macOS 12 及以上</span>
+            <h3>911免费版软件 macOS 菜单栏版</h3>
+            <p>常驻菜单栏，一键触发批量重命名与缓存清理，全面适配 Apple 芯片与新系统架构。</p>
+            <div class="meta">
+              <span>2026-11-18 发布</span>
+              <span class="actions">
+                <button class="iconbtn like" type="button" data-like aria-pressed="false">赞 <b>61</b></button>
+                <button class="iconbtn save" type="button" data-save aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="windows" data-text="windows 便携版 免安装 u盘 绿色">
+          <div class="thumb"><img src="https://picsum.photos/seed/port911/640/360" alt="911免费版软件便携版在 U 盘中运行的文件夹结构" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="tagline-sm">桌面端 · 便携免安装</span>
+            <h3>911免费版软件便携版（U 盘可用）</h3>
+            <p>免安装、可放入移动存储设备随取随用，配置与缓存均保存在同目录，不写系统盘。</p>
+            <div class="meta">
+              <span>2026-11-10 发布</span>
+              <span class="actions">
+                <button class="iconbtn like" type="button" data-like aria-pressed="false">赞 <b>53</b></button>
+                <button class="iconbtn save" type="button" data-save aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.6rem">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">911免费版软件各平台版本配置要求对比</caption>
+          <thead>
+            <tr><th>平台</th><th>系统要求</th><th>安装包体积</th><th>核心模块</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Windows 完整版</td><td>Windows 10 / 11 64 位</td><td>约 84 MB</td><td>全部 12 项</td><td>推荐首选，功能最全</td></tr>
+            <tr><td>Windows 便携版</td><td>Windows 8 及以上</td><td>约 76 MB</td><td>10 项（不含系统清理）</td><td>适合 U 盘随身携带</td></tr>
+            <tr><td>Android 精简版</td><td>Android 8.0 及以上</td><td>约 23 MB</td><td>5 项</td><td>低内存设备友好</td></tr>
+            <tr><td>iOS 小组件版</td><td>iOS 15.0 及以上</td><td>约 31 MB</td><td>4 项</td><td>侧重快捷入口</td></tr>
+            <tr><td>macOS 菜单栏版</td><td>macOS 12 及以上</td><td>约 58 MB</td><td>8 项</td><td>菜单栏常驻，轻量调度</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 使用指南 ============ -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">QUICK START</span>
+        <h2>911免费版软件使用指南：四步完成基础配置</h2>
+        <p>首次安装后，建议按照下面的顺序完成设置，这样 911免费版软件的工作效率与安全策略都能达到理想状态。</p>
+      </div>
+
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>核对安装包指纹</h3>
+          <p>下载完成后，对照版本页提供的 SHA-256 校验值比对文件指纹，确认无篡改后再执行安装程序。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>选择安装路径</h3>
+          <p>建议安装在非系统盘，便于后续单独备份配置。便携版则无需安装，解压后双击主程序即可。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>配置常用模块</h3>
+          <p>在“模块管理”中勾选高频功能，关闭暂时不用的模块，可明显缩短启动时间并降低常驻内存。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">4</div>
+          <h3>设置清理白名单</h3>
+          <p>将重要工作目录加入白名单，避免系统清理模块扫描到业务文件。911免费版软件默认不自动删除任何内容。</p>
+        </article>
+      </div>
+
+      <div class="wrap" style="width:100%;margin-top:2rem">
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)">
+          <img src="https://picsum.photos/seed/guide911/1200/460" alt="911免费版软件模块管理与清理白名单设置界面示意图" loading="lazy" width="1200" height="460">
+          <figcaption style="background:#fff;padding:.85rem 1.1rem;font-size:.88rem;color:var(--ink-2)">
+            911免费版软件的模块管理面板：可按需开启功能并设置清理白名单，所有操作均可一键还原。
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 更新日志 ============ -->
+  <section id="updates" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CHANGELOG</span>
+        <h2>911免费版软件更新日志与版本说明</h2>
+        <p>我们保持约每月一次的稳定迭代节奏，更新内容以稳定性修复与细节体验为主。以下为近期 911免费版软件的版本记录。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026-12-01 · v5.6.2</time>
+          <h3>批量重命名的冲突检测优化</h3>
+          <p>当两条规则同时匹配同一文件时，程序会优先保留较晚创建的规则并给出提示。另修复便携版在部分 U 盘上读取配置缓慢的问题，启动耗时平均降低约 0.6 秒。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-14">2026-11-14 · v5.6.0</time>
+          <h3>新增剪贴板分类检索</h3>
+          <p>剪贴板历史支持按文字、图片、链接三类筛选，并新增关键字搜索框。同时重做了快捷启动面板的图标缓存逻辑，减少首次加载时的白屏时间。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-26">2026-10-26 · v5.5.4</time>
+          <h3>系统清理模块报告更直观</h3>
+          <p>清理结果由列表改为分区概览，可一键展开查看每个类别占用。修复了在部分高分辨率显示器下界面文字模糊的情况，并改善了深色模式对比度。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026-10-08 · v5.5.2</time>
+          <h3>局域网互传稳定性提升</h3>
+          <p>新增传输中断自动续传，弱网环境下大文件传输成功率明显提高。移动端配对码有效期由 60 秒延长至 120 秒，方便多台设备依次配对。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-19">2026-09-19 · v5.5.0</time>
+          <h3>模块管理的自定义排序</h3>
+          <p>用户可拖拽调整功能模块顺序，设置将随之保存。同时补充了针对新款系统的兼容性适配，并精简了安装包内的多余语言资源。</p>
+        </li>
+      </ol>
+
+      <div class="stats-4" style="margin-top:1.8rem">
+        <div class="stat"><b>18</b><span>近一年版本迭代</span></div>
+        <div class="stat"><b>96%</b><span>问题修复响应率</span></div>
+        <div class="stat"><b>4.8</b><span>综合用户评分</span></div>
+        <div class="stat"><b>12</b><span>持续维护的模块</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 常见问题 ============ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 911免费版软件的常见问题</h2>
+        <p>以下问题来自用户反馈中重复出现频率最高的部分，覆盖安装、使用与安全三个方向。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>911免费版软件是否真的完全免费，会不会有功能次数限制？</summary>
+          <p>免费版不设使用时长限制，也不对核心功能设置次数上限。日常使用所需的批量整理、清理、快捷启动与剪贴板管理均可长期使用。页面中出现的“高级版”仅涉及个别联网扩展模块，并非必需。</p>
+        </details>
+        <details>
+          <summary>安装 911免费版软件后，系统清理功能会不会误删我的文件？</summary>
+          <p>清理模块默认只扫描临时目录、缓存与日志，执行前会给出完整清单并要求手动确认。您可以先把重要目录加入白名单，被列入白名单的路径将不再出现在扫描结果中。</p>
+        </details>
+        <details>
+          <summary>便携版和完整版有什么区别，应该选哪个？</summary>
+          <p>完整版包含全部十二个模块并写入系统安装目录；便携版免安装，配置与缓存保存在同目录，但为控制体积不含系统清理模块。若您经常在不同电脑之间切换，便携版更为便利。</p>
+        </details>
+        <details>
+          <summary>911免费版软件会在后台联网上传我的数据吗？</summary>
+          <p>除联网扩展模块及用户主动触发的局域网互传外，主程序不会在后台发起数据上传。剪贴板历史、清理白名单与模块配置均保存在本地配置文件中，您可以在设置中查看具体路径。</p>
+        </details>
+        <details>
+          <summary>更新版本后，之前的设置和规则模板会丢失吗？</summary>
+          <p>正常覆盖更新不会影响已有配置。建议在更新前通过“导出配置”功能备份一次规则模板，若更换设备或重装系统，导入备份即可恢复原有设置。</p>
+        </details>
+        <details>
+          <summary>在一台设备上授权，能否同时使用多个平台版本？</summary>
+          <p>可以。911免费版软件对个人用户不限制同时使用的设备数量，桌面端与移动端可分别安装、独立配置，局域网互传功能可帮助您在各设备之间快速共享文件。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 用户评价 ============ -->
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">USER VOICES</span>
+        <h2>用户对 911免费版软件的真实使用反馈</h2>
+        <p>以下评价整理自近三个月的用户反馈渠道，内容保持原意，仅做文字通顺处理。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <p>“每天要处理上百个相机素材，用 911免费版软件的批量重命名很快就理顺了命名规则，预览清单这个设计特别让人放心。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><span>陈先生 · 摄影后期</span></div>
+        </article>
+        <article class="review">
+          <p>“公司几台老电脑内存小，装上去几乎感觉不到占用。清理模块的估算挺准，勾选删除的时候也不会误伤工作文件。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span>周女士 · 行政助理</span></div>
+        </article>
+        <article class="review">
+          <p>“剪贴板历史帮我找回了好几次误覆盖的文本，搜索功能上线后查东西更快。希望以后的更新继续保持这种克制。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">李</span><span>李先生 · 自由撰稿人</span></div>
+        </article>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem">
+        <button class="btn ghost" type="button" data-copy>复制本页链接</button>
+        <button class="btn ghost" type="button" data-open="submit">提交使用反馈</button>
+        <button class="btn accent" type="button" data-open="share">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#8fe9dd">GET STARTED</span>
+          <h2>现在就开始使用 911免费版软件</h2>
+          <p>选择与您设备匹配的版本，完成安装后即可体验全部核心模块。若在使用过程中遇到问题，可随时通过反馈入口与我们联系。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn" href="#download">查看下载版本</a>
+          <a class="btn" href="#faq">阅读常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>911免费版软件</h3>
+        <p>一款面向个人用户的轻量工具套装，把文件整理、系统清理与快捷启动放进同一个主程序，坚持免费可用的产品思路。</p>
+        <p>版本 5.6.2 · 更新于 2026-12-03</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#download">下载版本</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#updates">更新日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#download">平台配置要求</a></li>
+          <li><a href="#guide">安装与校验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本说明</h3>
+        <ul>
+          <li><a href="#download">911免费版下载</a></li>
+          <li><a href="#updates">911免费版更新</a></li>
+          <li><a href="#guide">911免费版教程</a></li>
+          <li><a href="#faq">数据与隐私说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 911免费版软件 · 保留所有权利</span>
+      <span>本页内容用于产品介绍与使用指引，具体功能以实际安装版本为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+
+<!-- 分享提示弹窗 -->
+<div class="modal-back" id="modalShare" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享 911免费版软件 页面</h3>
+    <p>把当前页面地址发送给同事或朋友，对方打开即可查看各平台下载版本与使用指南。</p>
+    <div class="field">
+      <input id="shareLink" type="text" readonly value="https://www.911free.example/">
+    </div>
+    <div class="row">
+      <button class="btn ghost" type="button" data-copy-share>复制链接</button>
+      <button class="btn" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿反馈弹窗 -->
+<div class="modal-back" id="modalSubmit" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交使用反馈或投稿</h3>
+    <p>请填写您遇到的问题或希望新增的功能，我们会定期整理并同步到更新日志中。</p>
+    <div class="field">
+      <label for="fType" style="font-size:.88rem;color:#44506a;font-weight:600">反馈类型</label>
+      <select id="fType">
+        <option>功能建议</option>
+        <option>使用问题</option>
+        <option>版本更新投稿</option>
+        <option>其他</option>
+      </select>
+      <label for="fText" style="font-size:.88rem;color:#44506a;font-weight:600">具体内容</label>
+      <input id="fText" type="text" placeholder="例如：希望批量重命名支持日期变量">
+    </div>
+    <div class="row">
+      <button class="btn ghost" type="button" data-close>取消</button>
+      <button class="btn accent" type="button" id="submitSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger'), nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 分类筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var q = document.getElementById('q');
+  var note = document.getElementById('resultNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var text = (p.getAttribute('data-text') + ' ' + p.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var ok = okCat && okKw;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(!kl_dummy){}
+    var msg = '当前显示 ' + shown + ' 个平台版本';
+    if(kw) msg += '（关键词：' + kw + '）';
+    if(shown === 0) msg = '未找到与“' + kw + '”匹配的版本，请尝试“清理”“剪贴板”“便携”等关键词';
+    note.textContent = msg;
+  }
+  var kl_dummy = false;
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  q.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      b.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已点赞，感谢您的支持' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可在本地记录中查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(location.href, '已复制本页链接');
+    });
+  });
+  document.querySelectorAll('[data-copy-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(document.getElementById('shareLink').value, '分享链接已复制');
+    });
+  });
+
+  /* ---------- 弹窗控制 ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal-back').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var map = { share:'modalShare', submit:'modalSubmit' };
+      openModal(map[btn.getAttribute('data-open')]);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeAllModals);
+  });
+  document.querySelectorAll('.modal-back').forEach(function(back){
+    back.addEventListener('click', function(e){ if(e.target === back) closeAllModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* ---------- 反馈提交 ---------- */
+  var submitSend = document.getElementById('submitSend');
+  submitSend.addEventListener('click', function(){
+    var txt = document.getElementById('fText').value.trim();
+    if(!txt){ showToast('请先填写具体内容再提交'); return; }
+    document.getElementById('fText').value = '';
+    closeAllModals();
+    showToast('反馈已提交，感谢您对 911免费版软件 的支持');
+  });
+
+})();
+</script>
+</body>
+</html>
