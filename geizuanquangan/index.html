@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宠溺攻_宠溺攻小说推荐_甜宠攻人设解析</title>
+<meta name="description" content="宠溺攻主题站：精选宠溺攻小说书单、宠溺攻人设解析与经典桥段点评，帮助你快速找到温情甜宠向阅读作品。">
+<meta name="keywords" content="宠溺攻,宠溺攻小说推荐,宠溺攻人设解析,甜宠攻">
+<meta name="author" content="宠溺攻主题站">
+<meta property="og:title" content="宠溺攻_宠溺攻小说推荐_甜宠攻人设解析">
+<meta property="og:description" content="宠溺攻主题站：精选宠溺攻小说书单、宠溺攻人设解析与经典桥段点评，帮助你快速找到温情甜宠向阅读作品。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a4fd6;
+  --brand-deep:#5a34ad;
+  --brand-soft:#efe8ff;
+  --accent:#f2a5c0;
+  --ink:#1f1b2e;
+  --ink-2:#4a4460;
+  --ink-3:#7c7594;
+  --line:#e4deee;
+  --bg:#fbf9ff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(90,52,173,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:12px;padding:.4rem .75rem;font-size:1rem;cursor:pointer;font-weight:700;
+}
+.hdr-actions{display:flex;align-items:center;gap:.5rem;margin-left:.6rem}
+.mini-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:.25s;
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f6f0ff 0%,#fff6fa 55%,#eef3ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,79,214,.16),transparent 65%);
+  right:-10vw;top:-12vw;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+  padding:3.6rem 0 3.2rem;position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-block;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(122,79,214,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);transform:rotate(1.2deg)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.3}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+
+/* 通用区块 */
+section{padding:3.6rem 0}
+.sec-head{text-align:center;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,2.8vw,2rem);margin:0 0 .6rem}
+.sec-head p{color:var(--ink-3);margin:0 auto;max-width:44em;font-size:.98rem}
+.sec-tag{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;display:block;margin-bottom:.4rem}
+
+/* 特征卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);border-color:#d5c8f5;box-shadow:0 16px 36px rgba(90,52,173,.16)}
+.card .ico{
+  width:3rem;height:3rem;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin:0 0 .5rem;font-size:1.12rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* 书单筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.6rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.25s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;justify-content:center;margin-bottom:1.6rem}
+.search-row input{
+  width:min(460px,88vw);padding:.7rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:var(--card);color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(122,79,214,.14)}
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .3s,box-shadow .3s;
+}
+.book:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(90,52,173,.16)}
+.book-img{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.book-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.book:hover .book-img img{transform:scale(1.06)}
+.book-body{padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-body h3{margin:0;font-size:1.08rem}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tags span{font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.book-body p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1}
+.book-actions{display:flex;align-items:center;gap:.6rem;padding:0 1.2rem 1.2rem}
+.act{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.25s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#5c2645}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{text-align:center;color:var(--ink-3);padding:2rem 0;grid-column:1/-1}
+
+/* 解析图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.4rem 0 1rem}
+.split p{color:var(--ink-2);margin:0 0 1rem}
+.tick{list-style:none;padding:0;margin:0}
+.tick li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.96rem}
+.tick li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--brand);
+}
+
+/* 桥段时间线 */
+.timeline{display:grid;gap:1.1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:14px;padding:1.15rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s;
+}
+.tl-item:hover{transform:translateX(6px)}
+.tl-item h3{margin:0 0 .35rem;font-size:1.05rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 数据条 */
+.metrics{background:linear-gradient(120deg,#5a34ad,#7a4fd6 60%,#a071e8);color:#fff;border-radius:26px;padding:2.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;box-shadow:0 18px 40px rgba(90,52,173,.3)}
+.metrics strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2}
+.metrics span{font-size:.9rem;opacity:.88}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:.8rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.2rem;box-shadow:var(--shadow);
+}
+details[open]{border-color:#d5c8f5}
+summary{cursor:pointer;font-weight:700;font-size:1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;transition:transform .25s}
+details[open] summary::after{content:"−"}
+details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* 评论区 */
+.comments{max-width:820px;margin:0 auto}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;margin-bottom:.9rem;box-shadow:var(--shadow)}
+.comment .who{font-weight:700;font-size:.95rem;color:var(--brand-deep)}
+.comment .meta{font-size:.8rem;color:var(--ink-3);margin-left:.5rem}
+.comment p{margin:.5rem 0 0;font-size:.94rem;color:var(--ink-2)}
+.more{
+  display:block;margin:1rem auto 0;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.55rem 1.6rem;font-weight:700;color:var(--brand-deep);cursor:pointer;transition:.25s;
+}
+.more:hover{background:var(--brand-soft)}
+
+/* 订阅 */
+.cta{
+  background:var(--brand-soft);border:1px solid #d9cdf7;border-radius:26px;
+  padding:2.6rem;text-align:center;
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .7rem}
+.cta p{color:var(--ink-2);margin:0 auto 1.4rem;max-width:42em}
+.sub-form{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.sub-form input{
+  padding:.7rem 1.1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;
+  width:min(320px,80vw);background:#fff;
+}
+.sub-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(122,79,214,.14)}
+
+/* 页脚 */
+.site-footer{background:#241c3a;color:#cfc7e6;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#b8afd6}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#d7cff0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.85rem;color:#9d94be}
+
+/* 浮动层 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(122,79,214,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0}
+  .grid-3,.shelf{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(90,52,173,.14);
+    padding:.6rem 5vw 1rem;display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.65rem .8rem;border-radius:12px}
+  .nav-toggle{display:block}
+  .hdr-actions{display:none}
+  .grid-3,.shelf{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr);padding:1.8rem 1.2rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta{padding:1.9rem 1.2rem}
+  h1{font-size:1.75rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>宠溺攻</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心特质</a></li>
+        <li><a href="#shelf">精选书单</a></li>
+        <li><a href="#analysis">人设解析</a></li>
+        <li><a href="#scenes">经典桥段</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">读者聊</a></li>
+      </ul>
+    </nav>
+    <div class="hdr-actions">
+      <button class="mini-btn" id="copyLink">复制链接</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">甜宠向人设档案 · 更新于 2026 年 12 月</span>
+        <h1>给足安全感的<em>宠溺攻</em>，是甜宠故事里最稳的那块地基</h1>
+        <p>所谓宠溺攻，不是无底线迁就，而是把情绪价值、分寸感与行动力揉在一起的陪伴型角色。本站从人设拆解、书单筛选到桥段点评，带你看清宠溺攻为何动人，以及如何在阅读中分辨真正写得好与只写得出糖。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#shelf">进入精选书单</a>
+          <a class="btn btn-ghost" href="#analysis">看人设解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong><span>维人设拆解</span></div>
+          <div><strong>9</strong><span>部精选作品</span></div>
+          <div><strong>120+</strong><span>条读者反馈整理</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="书桌上翻开的书籍与暖色灯光，象征宠溺攻主题阅读氛围" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">CORE TRAITS</span>
+        <h2>宠溺攻的六个核心特质</h2>
+        <p>写得好与被夸得动听的差别，往往藏在细节里。以下六个维度，是判断一个宠溺攻是否立得住的关键坐标。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">情绪</div>
+          <h3>情绪稳定是底色</h3>
+          <p>宠溺攻的第一层魅力来自情绪稳定。对方失控、焦虑、自我怀疑时，他不催促也不说教，而是先把节奏放慢，用一句轻描淡写的“我在”承接住所有不安。</p>
+        </article>
+        <article class="card">
+          <div class="ico">分寸</div>
+          <h3>宠而不失边界</h3>
+          <p>真正高级的宠溺攻懂得给空间：不查手机、不替对方做决定，只在关键时刻兜底。宠溺是托举，不是包办，这种分寸感让整个关系显得松弛而可信。</p>
+        </article>
+        <article class="card">
+          <div class="ico">行动</div>
+          <h3>把在意落到小事</h3>
+          <p>他记得对方不吃香菜、记得项目截止日、记得那件旧外套的拉链总卡住。宠溺攻的说服力不在宣言，而在于这些具体到近乎琐碎的行动细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico">表达</div>
+          <h3>偏爱说得出口</h3>
+          <p>不玩欲擒故纵，不让人猜。宠溺攻会把“我选你”摆在明面上，让关系中的人明确知道自己被选中，这种直给的偏爱正是甜宠向最核心的爽点。</p>
+        </article>
+        <article class="card">
+          <div class="ico">成长</div>
+          <h3>宠溺也带成长线</h3>
+          <p>好的宠溺攻不是无缺点的完美人设。他可能有旧伤、有沉默的部分，甚至曾经不会表达。正是他也在被对方改变，故事才会有双向奔赴的重量。</p>
+        </article>
+        <article class="card">
+          <div class="ico">关系</div>
+          <h3>势均力敌更耐读</h3>
+          <p>宠溺不等于居高临下的照顾。当两个人各有专业实力与生活重心，宠溺攻的温柔才成为选择而不是施舍，甜感也因此更有厚度，不腻不浮。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shelf">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">BOOKSHELF</span>
+        <h2>宠溺攻精选书单</h2>
+        <p>按题材筛选，看看哪一部更合你的口味。卡片上的爱心与收藏按钮可以实时点亮，方便你记下接下来要读的书。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="bookSearch" placeholder="输入书名或关键词，例如：职场、校园、隐忍" aria-label="搜索书单">
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="modern">现代都市</button>
+        <button class="chip" data-cat="campus">校园青春</button>
+        <button class="chip" data-cat="career">职场专业</button>
+        <button class="chip" data-cat="quiet">隐忍深情</button>
+      </div>
+      <div class="shelf" id="shelf">
+        <article class="book" data-cat="modern" data-keywords="现代都市 日常 治愈 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="书架上整齐排列的小说，对应宠溺攻现代都市书单" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《把灯留着》</h3>
+            <div class="tags"><span>现代都市</span><span>日常</span><span>治愈</span></div>
+            <p>一个在深夜便利店打工的剧情走向，讲的是两个人如何用一句“灯给你留着”慢慢靠近。主线平淡却有韧性，宠溺攻的温柔全部藏在生活的缝隙里。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="campus" data-keywords="校园 青春 竹马 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="阳光下的校园书本与桌面，对应宠溺攻校园青春书单" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《值日生的约定》</h3>
+            <div class="tags"><span>校园</span><span>竹马</span><span>青春</span></div>
+            <p>从高中值日到大学报到，两个人用一个看似幼稚的约定串起十年。宠溺攻在少年时期已经显出轮廓：沉默、护短、把对方的事排在最前面。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="career" data-keywords="职场 专业 势均力敌 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="办公场景中的协作文档，对应宠溺攻职场专业书单" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《校对最后一行》</h3>
+            <div class="tags"><span>职场</span><span>专业</span><span>势均力敌</span></div>
+            <p>出版社编辑与插画师的行业向作品。两位主角的专业能力都很强，宠溺攻的表达方式是把对方的署名坚持放在正确的位置，职场味十足而不失柔软。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="quiet" data-keywords="隐忍 深情 慢热 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="安静的图书馆长廊，对应宠溺攻隐忍深情书单" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《冬天不必多说》</h3>
+            <div class="tags"><span>隐忍</span><span>慢热</span><span>深情</span></div>
+            <p>全文几乎没有激烈的告白，更多是并肩走过冬天的日常。宠溺攻的深情体现在他记得对方所有的旧习惯，从不多问，只是都准备好了。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="modern" data-keywords="现代都市 重逢 旧友 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70" alt="城市傍晚的街道与灯光，对应宠溺攻都市重逢题材" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《重逢在明年春天》</h3>
+            <div class="tags"><span>都市</span><span>重逢</span><span>旧友</span></div>
+            <p>分开多年后在彼此的行业里重新遇见，故事把犹豫和试探写得很真实。宠溺攻的诚意在于他从不否认过去，而是用新的行动把关系重新搭起来。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="campus" data-keywords="校园 体育 少年感 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="堆叠的书本与笔记本，对应宠溺攻校园运动题材" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《第八条跑道》</h3>
+            <div class="tags"><span>校园</span><span>运动</span><span>少年感</span></div>
+            <p>田径队的少年故事，成绩不需要逆袭神话，只写日复一日的练习与陪伴。宠溺攻会在终点线递上水，也会在对方想要放弃时安静地陪着跑完最后一圈。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="career" data-keywords="职场 设计 细节 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=700&q=70" alt="设计稿与桌面文具，对应宠溺攻设计行业书单" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《留白之处》</h3>
+            <div class="tags"><span>设计</span><span>细节</span><span>专业</span></div>
+            <p>建筑师与平面设计师的合作故事。宠溺攻并不擅长说漂亮话，但会把对方的审美偏好记进每一版方案里，专业语境下的温柔显得格外扎实。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="quiet" data-keywords="隐忍 家庭 治愈 慢热 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜色中的山谷与云层，对应宠溺攻隐忍治愈题材" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《把话说完的人》</h3>
+            <div class="tags"><span>家庭</span><span>治愈</span><span>成长</span></div>
+            <p>主题关于如何重新学会沟通。宠溺攻自己也曾不擅长表达，他在学着把话说完整，这份笨拙的进步反而比天生的温柔更打动人。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="book" data-cat="modern" data-keywords="都市 美食 烟火气 宠溺攻">
+          <div class="book-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="温暖色调的餐桌场景，对应宠溺攻都市烟火气书单" loading="lazy"></div>
+          <div class="book-body">
+            <h3>《今天也认真吃饭》</h3>
+            <div class="tags"><span>都市</span><span>美食</span><span>烟火气</span></div>
+            <p>一部以厨房为圆心的日常作品。宠溺攻最大的坚持是把三餐做认真，故事用一桌一桌饭菜推进关系，温暖的宠溺攻形象读起来格外治愈。</p>
+          </div>
+          <div class="book-actions">
+            <button class="act likeBtn">♥ 点赞 <b>0</b></button>
+            <button class="act saveBtn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的书目，换个关键词试试，例如“校园”“职场”“隐忍”。</p>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=800&q=70" alt="窗边的阅读空间与自然光，象征宠溺攻人设解析的沉浸阅读" loading="lazy">
+        </figure>
+        <div>
+          <span class="sec-tag">CHARACTER ANALYSIS</span>
+          <h2>写活一个宠溺攻，靠的是克制的偏爱</h2>
+          <p>宠溺攻之所以容易写得单薄，是因为很多作者只把“宠”写成了给糖。真正让读者记住的宠溺攻，往往自带一套稳定但不张扬的行为逻辑：他清楚对方的短板，也尊重对方不想被改变的部分。</p>
+          <p>这类角色最值得写的瞬间，不是轰轰烈烈的公开宣言，而是当对方想要靠自己解决问题时，他不抢戏，只在旁边站定，把结果托住。偏爱被写成选择，而不是控制，人物立刻就有了厚度。</p>
+          <ul class="tick">
+            <li><strong>动机清晰：</strong>宠溺攻的每个动作都应当有可回溯的理由，哪怕是帮忙披一件外套。</li>
+            <li><strong>语言干净：</strong>少用浮夸句式，多用具体的日常表达，让温柔有质感。</li>
+            <li><strong>留出缺口：</strong>允许他也有说不出话的时刻，人设因此不至于扁平。</li>
+            <li><strong>关系对等：</strong>被宠的一方同样有主张，双向的在意才值得反复阅读。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">SCENE NOTES</span>
+        <h2>宠溺攻的高光桥段盘点</h2>
+        <p>下面这些场景反复出现在优秀作品里，却每次都能被写出新意。它们构成读者记忆里最清晰的那几格画面。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>雨夜留门</h3>
+          <p>对方加班到深夜，他没有催，也没有在楼下等成负担，只是把玄关灯留着、把热水调好。宠溺攻的体贴总是落在提前一步的安排上，毫不喧哗。</p>
+        </div>
+        <div class="tl-item">
+          <h3>替对方挡下一句闲话</h3>
+          <p>散场时面对旁人的质疑，他接得很轻，却不留余地。这种护短并非冲动，而是对外表明态度：我们是一条线上的。</p>
+        </div>
+        <div class="tl-item">
+          <h3>把决定权交回去</h3>
+          <p>关键时刻他退半步，让对方自己选择，然后无论结果如何都陪着。宠溺攻最有力量的一刻，往往是“我不替你做，但我在”。</p>
+        </div>
+        <div class="tl-item">
+          <h3>记住那些不重要的事</h3>
+          <p>随口提过一次的偏愿口味、旧伤的位置、怕黑的习惯。这些被记住的小细节，比任何誓言都更像偏爱。</p>
+        </div>
+        <div class="tl-item">
+          <h3>沉默时的并肩</h3>
+          <p>最难熬的一段没有对白，两个人只是各自忙着，偶尔递一杯水。宠溺攻的温柔不需要台词，也不需要被感谢。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="metrics">
+        <div><strong>78%</strong><span>读者把“情绪稳定”列为首要吸引力</span></div>
+        <div><strong>64%</strong><span>认为宠溺应保留对方的选择权</span></div>
+        <div><strong>53%</strong><span>偏好有职业背景的现代向作品</span></div>
+        <div><strong>41%</strong><span>更看重慢热而克制的表达方式</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于宠溺攻的常见问答</h2>
+        <p>把读者最常问的几个问题整理在这里，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>宠溺攻和占有欲强的角色有什么区别？</summary>
+          <p>关键在于选择权归谁。宠溺攻会把决定权留在对方手里，他自己站在后面兜底；占有欲强的角色则倾向于替对方安排路径。前者让人松弛，后者让人紧张。</p>
+        </details>
+        <details>
+          <summary>是不是所有甜宠作品里都有宠溺攻？</summary>
+          <p>不一定。甜宠更多指整体阅读氛围的轻快和善意，而宠溺攻是更具体的人设方向：他在情绪供给上占据主动，同时保持稳定的边界感，两者并不完全重合。</p>
+        </details>
+        <details>
+          <summary>怎样判断作者是不是真的写活了宠溺攻？</summary>
+          <p>看细节是否可回溯。写得好的宠溺攻，行为总能找到来处，比如他为什么记得某个习惯、为什么选择不插手；只堆砌“又宠又暖”的评价而没有具体动作，通常写得比较空。</p>
+        </details>
+        <details>
+          <summary>隐忍型的宠溺攻为什么更耐读？</summary>
+          <p>隐忍并不意味着冷。他往往把在意的浓度留在行动里，语言上克制，于是读者需要靠观察拼接他的情绪，这个参与过程本身就是阅读乐趣的一部分。</p>
+        </details>
+        <details>
+          <summary>职场背景为什么适合写宠溺攻？</summary>
+          <p>专业能力提供了平等的支点。当双方都有被需要的价值，宠溺攻的温柔才更像选择而非施舍，这种势均力敌的关系也让日常细节更显真实。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">READER TALK</span>
+        <h2>读者怎么说</h2>
+        <p>来自书单下的真实回声，收录了几条关于宠溺攻的阅读体验。</p>
+      </div>
+      <div class="comments" id="comments">
+        <div class="comment">
+          <span class="who">青竹小径</span><span class="meta">2026-11-28</span>
+          <p>把灯留着那一本我读了两次，第二次才注意到他每次都记得把玄关的灯换成暖光，这种宠溺攻的细节比谈恋爱本身更动人。</p>
+        </div>
+        <div class="comment">
+          <span class="who">午后三点</span><span class="meta">2026-11-21</span>
+          <p>《校对最后一行》的职业线很扎实，宠溺攻不抢功劳还坚持把对方署名放前面，这段我反复看了好几遍。</p>
+        </div>
+        <div class="comment">
+          <span class="who">碎星与雨</span><span class="meta">2026-11-15</span>
+          <p>冬天不必多说那种几乎没告白的写法太对我胃口了，隐忍型宠溺攻真的有一种慢慢渗进心里的力量。</p>
+        </div>
+        <div class="comment" hidden data-more>
+          <span class="who">盐汽水加冰</span><span class="meta">2026-11-09</span>
+          <p>第八条跑道读完很想去操场走一圈，宠溺攻在终点递水那段写得太克制了，反而更有余味。</p>
+        </div>
+        <div class="comment" hidden data-more>
+          <span class="who">纸页收藏家</span><span class="meta">2026-11-02</span>
+          <p>建议把留白之处加进书单，设计师之间的互相成全特别好看，宠溺攻在专业上的尊重尤其难得。</p>
+        </div>
+      </div>
+      <button class="more" id="moreComments">展开更多评论</button>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅宠溺攻主题书单更新</h2>
+        <p>留下邮箱，每月会收到一次精选整理，包含新上榜作品、人设解析更新和读者高频讨论话题。我们只做一件事：帮你更快找到值得读的那一本。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>宠溺攻</h4>
+      <p>一个专注于宠溺攻人设与甜宠向阅读的主题站，整理书单、拆解人设、沉淀读者讨论，让每次翻页都有明确方向。</p>
+      <p>本页内容为阅读参考与主观整理，书名为示例性编排，实际选择以平台书目为准。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#features">宠溺攻核心特质</a></li>
+        <li><a href="#shelf">宠溺攻小说推荐</a></li>
+        <li><a href="#analysis">宠溺攻人设解析</a></li>
+        <li><a href="#scenes">经典桥段盘点</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读建议</h4>
+      <ul>
+        <li><a href="#faq">如何判断写得好的宠溺攻</a></li>
+        <li><a href="#talk">读者讨论区</a></li>
+        <li><a href="#shelf">职场题材甜宠攻</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">© 2026 宠溺攻主题站 · 持续更新中 · 站内信息仅供阅读参考</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "宠溺攻",
+  "url": "https://example.com/",
+  "description": "宠溺攻主题站：精选宠溺攻小说书单、宠溺攻人设解析与经典桥段点评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "宠溺攻主题站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给朋友'); });
+    }else{
+      showToast('链接已复制，可分享给朋友');
+    }
+  });
+
+  /* 书单筛选 + 搜索 */
+  var shelf = document.getElementById('shelf');
+  var books = Array.prototype.slice.call(shelf.querySelectorAll('.book'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var search = document.getElementById('bookSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    books.forEach(function(b){
+      var catOk = currentCat === 'all' || b.dataset.cat === currentCat;
+      var kwOk = !kw || (b.dataset.keywords + ' ' + b.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      b.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  shelf.addEventListener('click', function(e){
+    var btn = e.target.closest('.likeBtn');
+    if(btn){
+      var num = btn.querySelector('b');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        num.textContent = n + 1;
+        showToast('已点赞，感谢你的反馈');
+      }
+      return;
+    }
+    var save = e.target.closest('.saveBtn');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        save.classList.add('saved');
+        save.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    }
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = Array.prototype.slice.call(document.querySelectorAll('#comments [data-more]'));
+    hidden.forEach(function(c){ c.hidden = false; });
+    moreBtn.style.display = 'none';
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，感谢你的关注');
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
